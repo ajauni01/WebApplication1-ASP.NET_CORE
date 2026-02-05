@@ -1,0 +1,20 @@
+@model IEnumerable<WebApplication1.Models.Pie>
+
+<!DOCTYPE html>
+<html>
+	<head>
+	<title>Pie List</title>
+	</head>
+	<body>
+		<h1>@ViewBag.CurrentCategory</h1>
+
+		@foreach (var pie in Model)
+		{
+			<div>
+				<h2>@pie.Name</h2>
+				<p>@pie.Description</p>
+				<p>Price: @pie.Price.ToString("C")</p>
+			</div>
+		}
+	</body>
+</html>
