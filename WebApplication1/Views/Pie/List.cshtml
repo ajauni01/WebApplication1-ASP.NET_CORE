@@ -6,14 +6,14 @@
 	<title>Pie List</title>
 	</head>
 	<body>
-		<h1>@ViewBag.CurrentCategory</h1>
+		<h1>@Model.CurrentCategory</h1>
 
 		@foreach (var pie in Model.Pies)
 		{
 			<div>
 				<h2>@pie.Name</h2>
 				<p>@pie.ShortDescription</p>
-				<p>Price: @pie.Price.ToString("C")</p>
+				<p>@pie.Price.ToString("C")</p>
 			</div>
 		}
 	</body>
